@@ -1,3 +1,4 @@
-VLO mapping and vocabularies
+# VLO mapping and vocabularies
 
-[[vlo_mapping_workflow.png]]
+## Files
+* [vlo_mapping_workflow.png](../vlo_mapping_workflow.png)
